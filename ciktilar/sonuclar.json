@@ -1,0 +1,709 @@
+{
+  "depo": "Avcilar_Merkez",
+  "adresler": [
+    "Ambarli",
+    "Avcilar_Sahil",
+    "Gumuspala",
+    "Cihangir",
+    "Universite_Mah",
+    "MKP",
+    "Yesilkent",
+    "Tahtakale"
+  ],
+  "ogrenci_no": 2322120090,
+  "nokta_sayisi": 14,
+  "yol_sayisi": 23,
+  "a_yildiz": [
+    {
+      "hedef": "Ambarli",
+      "yol_h": [
+        "Avcilar_Merkez",
+        "Ambarli"
+      ],
+      "km_h": 1.77,
+      "acilan_h": 2,
+      "acilan_h_sira": [
+        "Avcilar_Merkez",
+        "Ambarli"
+      ],
+      "acilan_0": 3,
+      "acilan_0_sira": [
+        "Avcilar_Merkez",
+        "Devlet_Hastanesi",
+        "Ambarli"
+      ]
+    },
+    {
+      "hedef": "Avcilar_Sahil",
+      "yol_h": [
+        "Avcilar_Merkez",
+        "Avcilar_Sahil"
+      ],
+      "km_h": 2.05,
+      "acilan_h": 2,
+      "acilan_h_sira": [
+        "Avcilar_Merkez",
+        "Avcilar_Sahil"
+      ],
+      "acilan_0": 5,
+      "acilan_0_sira": [
+        "Avcilar_Merkez",
+        "Devlet_Hastanesi",
+        "Ambarli",
+        "Pelican_Mall",
+        "Avcilar_Sahil"
+      ]
+    },
+    {
+      "hedef": "Gumuspala",
+      "yol_h": [
+        "Avcilar_Merkez",
+        "Devlet_Hastanesi",
+        "Gumuspala"
+      ],
+      "km_h": 2.83,
+      "acilan_h": 3,
+      "acilan_h_sira": [
+        "Avcilar_Merkez",
+        "Devlet_Hastanesi",
+        "Gumuspala"
+      ],
+      "acilan_0": 7,
+      "acilan_0_sira": [
+        "Avcilar_Merkez",
+        "Devlet_Hastanesi",
+        "Ambarli",
+        "Pelican_Mall",
+        "Avcilar_Sahil",
+        "Universite_Mah",
+        "Gumuspala"
+      ]
+    },
+    {
+      "hedef": "Cihangir",
+      "yol_h": [
+        "Avcilar_Merkez",
+        "Ambarli",
+        "Cihangir"
+      ],
+      "km_h": 3.65,
+      "acilan_h": 6,
+      "acilan_h_sira": [
+        "Avcilar_Merkez",
+        "Pelican_Mall",
+        "Ambarli",
+        "Universite_Mah",
+        "Devlet_Hastanesi",
+        "Cihangir"
+      ],
+      "acilan_0": 9,
+      "acilan_0_sira": [
+        "Avcilar_Merkez",
+        "Devlet_Hastanesi",
+        "Ambarli",
+        "Pelican_Mall",
+        "Avcilar_Sahil",
+        "Universite_Mah",
+        "Gumuspala",
+        "Denizkoskler",
+        "Cihangir"
+      ]
+    },
+    {
+      "hedef": "Universite_Mah",
+      "yol_h": [
+        "Avcilar_Merkez",
+        "Universite_Mah"
+      ],
+      "km_h": 2.39,
+      "acilan_h": 2,
+      "acilan_h_sira": [
+        "Avcilar_Merkez",
+        "Universite_Mah"
+      ],
+      "acilan_0": 6,
+      "acilan_0_sira": [
+        "Avcilar_Merkez",
+        "Devlet_Hastanesi",
+        "Ambarli",
+        "Pelican_Mall",
+        "Avcilar_Sahil",
+        "Universite_Mah"
+      ]
+    },
+    {
+      "hedef": "MKP",
+      "yol_h": [
+        "Avcilar_Merkez",
+        "Pelican_Mall",
+        "MKP"
+      ],
+      "km_h": 4.16,
+      "acilan_h": 3,
+      "acilan_h_sira": [
+        "Avcilar_Merkez",
+        "Pelican_Mall",
+        "MKP"
+      ],
+      "acilan_0": 10,
+      "acilan_0_sira": [
+        "Avcilar_Merkez",
+        "Devlet_Hastanesi",
+        "Ambarli",
+        "Pelican_Mall",
+        "Avcilar_Sahil",
+        "Universite_Mah",
+        "Gumuspala",
+        "Denizkoskler",
+        "Cihangir",
+        "MKP"
+      ]
+    },
+    {
+      "hedef": "Yesilkent",
+      "yol_h": [
+        "Avcilar_Merkez",
+        "Pelican_Mall",
+        "MKP",
+        "Yesilkent"
+      ],
+      "km_h": 8.32,
+      "acilan_h": 7,
+      "acilan_h_sira": [
+        "Avcilar_Merkez",
+        "Pelican_Mall",
+        "Universite_Mah",
+        "MKP",
+        "Devlet_Hastanesi",
+        "Ambarli",
+        "Yesilkent"
+      ],
+      "acilan_0": 12,
+      "acilan_0_sira": [
+        "Avcilar_Merkez",
+        "Devlet_Hastanesi",
+        "Ambarli",
+        "Pelican_Mall",
+        "Avcilar_Sahil",
+        "Universite_Mah",
+        "Gumuspala",
+        "Denizkoskler",
+        "Cihangir",
+        "MKP",
+        "Firuzkoy",
+        "Yesilkent"
+      ]
+    },
+    {
+      "hedef": "Tahtakale",
+      "yol_h": [
+        "Avcilar_Merkez",
+        "Pelican_Mall",
+        "MKP",
+        "Firuzkoy",
+        "Tahtakale"
+      ],
+      "km_h": 14.03,
+      "acilan_h": 13,
+      "acilan_h_sira": [
+        "Avcilar_Merkez",
+        "Pelican_Mall",
+        "Universite_Mah",
+        "Devlet_Hastanesi",
+        "MKP",
+        "Ambarli",
+        "Gumuspala",
+        "Firuzkoy",
+        "Cihangir",
+        "Avcilar_Sahil",
+        "Yesilkent",
+        "Denizkoskler",
+        "Tahtakale"
+      ],
+      "acilan_0": 13,
+      "acilan_0_sira": [
+        "Avcilar_Merkez",
+        "Devlet_Hastanesi",
+        "Ambarli",
+        "Pelican_Mall",
+        "Avcilar_Sahil",
+        "Universite_Mah",
+        "Gumuspala",
+        "Denizkoskler",
+        "Cihangir",
+        "MKP",
+        "Firuzkoy",
+        "Yesilkent",
+        "Tahtakale"
+      ]
+    }
+  ],
+  "optimum_tur": [
+    "Avcilar_Merkez",
+    "Avcilar_Sahil",
+    "Ambarli",
+    "Cihangir",
+    "MKP",
+    "Yesilkent",
+    "Tahtakale",
+    "Universite_Mah",
+    "Gumuspala",
+    "Avcilar_Merkez"
+  ],
+  "optimum_uzunluk": 42.47,
+  "permutasyon_sayisi": 40320,
+  "ozet_mutasyonlu": {
+    "en_iyi": 42.47,
+    "ortalama": 42.47,
+    "en_kotu": 42.47,
+    "optimuma_ulasma": 10
+  },
+  "ozet_mutasyonsuz": {
+    "en_iyi": 42.47,
+    "ortalama": 42.548,
+    "en_kotu": 43.25,
+    "optimuma_ulasma": 9
+  },
+  "mutasyonlu": [
+    {
+      "seed": 2322120090,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Avcilar_Sahil",
+        "Ambarli",
+        "Cihangir",
+        "MKP",
+        "Yesilkent",
+        "Tahtakale",
+        "Universite_Mah",
+        "Gumuspala",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 25,
+      "nesil1_en_iyi": 48.86,
+      "nesil1_ort": 62.81,
+      "nesil200_ort": 60.96
+    },
+    {
+      "seed": 2322120091,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Gumuspala",
+        "Avcilar_Sahil",
+        "Ambarli",
+        "Cihangir",
+        "MKP",
+        "Yesilkent",
+        "Tahtakale",
+        "Universite_Mah",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 73,
+      "nesil1_en_iyi": 52.3,
+      "nesil1_ort": 62.88,
+      "nesil200_ort": 56.12
+    },
+    {
+      "seed": 2322120092,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Universite_Mah",
+        "Tahtakale",
+        "Yesilkent",
+        "MKP",
+        "Cihangir",
+        "Ambarli",
+        "Avcilar_Sahil",
+        "Gumuspala",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 10,
+      "nesil1_en_iyi": 51.06,
+      "nesil1_ort": 64.07,
+      "nesil200_ort": 58.08
+    },
+    {
+      "seed": 2322120093,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Universite_Mah",
+        "Tahtakale",
+        "Yesilkent",
+        "MKP",
+        "Cihangir",
+        "Ambarli",
+        "Avcilar_Sahil",
+        "Gumuspala",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 36,
+      "nesil1_en_iyi": 52.51,
+      "nesil1_ort": 62.36,
+      "nesil200_ort": 60.27
+    },
+    {
+      "seed": 2322120094,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Gumuspala",
+        "Avcilar_Sahil",
+        "Ambarli",
+        "Cihangir",
+        "MKP",
+        "Yesilkent",
+        "Tahtakale",
+        "Universite_Mah",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 113,
+      "nesil1_en_iyi": 49.75,
+      "nesil1_ort": 62.44,
+      "nesil200_ort": 58.7
+    },
+    {
+      "seed": 2322120095,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Gumuspala",
+        "Universite_Mah",
+        "Tahtakale",
+        "Yesilkent",
+        "MKP",
+        "Cihangir",
+        "Ambarli",
+        "Avcilar_Sahil",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 68,
+      "nesil1_en_iyi": 45.38,
+      "nesil1_ort": 61.09,
+      "nesil200_ort": 56.18
+    },
+    {
+      "seed": 2322120096,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Universite_Mah",
+        "Tahtakale",
+        "Yesilkent",
+        "MKP",
+        "Cihangir",
+        "Ambarli",
+        "Avcilar_Sahil",
+        "Gumuspala",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 34,
+      "nesil1_en_iyi": 49.76,
+      "nesil1_ort": 62.73,
+      "nesil200_ort": 57.26
+    },
+    {
+      "seed": 2322120097,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Avcilar_Sahil",
+        "Ambarli",
+        "Cihangir",
+        "MKP",
+        "Yesilkent",
+        "Tahtakale",
+        "Universite_Mah",
+        "Gumuspala",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 60,
+      "nesil1_en_iyi": 48.28,
+      "nesil1_ort": 62.68,
+      "nesil200_ort": 60.62
+    },
+    {
+      "seed": 2322120098,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Avcilar_Sahil",
+        "Ambarli",
+        "Cihangir",
+        "MKP",
+        "Yesilkent",
+        "Tahtakale",
+        "Universite_Mah",
+        "Gumuspala",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 13,
+      "nesil1_en_iyi": 53.51,
+      "nesil1_ort": 65.29,
+      "nesil200_ort": 57.35
+    },
+    {
+      "seed": 2322120099,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Avcilar_Sahil",
+        "Ambarli",
+        "Cihangir",
+        "MKP",
+        "Yesilkent",
+        "Tahtakale",
+        "Universite_Mah",
+        "Gumuspala",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 13,
+      "nesil1_en_iyi": 51.44,
+      "nesil1_ort": 63.47,
+      "nesil200_ort": 60.1
+    }
+  ],
+  "mutasyonsuz": [
+    {
+      "seed": 2322120090,
+      "en_iyi_uzunluk": 43.25,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Ambarli",
+        "Cihangir",
+        "MKP",
+        "Yesilkent",
+        "Tahtakale",
+        "Universite_Mah",
+        "Gumuspala",
+        "Avcilar_Sahil",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": null,
+      "nesil1_en_iyi": 48.86,
+      "nesil1_ort": 62.81,
+      "nesil200_ort": 60.23
+    },
+    {
+      "seed": 2322120091,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Gumuspala",
+        "Avcilar_Sahil",
+        "Ambarli",
+        "Cihangir",
+        "MKP",
+        "Yesilkent",
+        "Tahtakale",
+        "Universite_Mah",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 121,
+      "nesil1_en_iyi": 52.3,
+      "nesil1_ort": 62.88,
+      "nesil200_ort": 56.91
+    },
+    {
+      "seed": 2322120092,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Universite_Mah",
+        "Tahtakale",
+        "Yesilkent",
+        "MKP",
+        "Cihangir",
+        "Ambarli",
+        "Avcilar_Sahil",
+        "Gumuspala",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 19,
+      "nesil1_en_iyi": 51.06,
+      "nesil1_ort": 64.07,
+      "nesil200_ort": 59.51
+    },
+    {
+      "seed": 2322120093,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Gumuspala",
+        "Avcilar_Sahil",
+        "Ambarli",
+        "Cihangir",
+        "MKP",
+        "Yesilkent",
+        "Tahtakale",
+        "Universite_Mah",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 53,
+      "nesil1_en_iyi": 52.51,
+      "nesil1_ort": 62.36,
+      "nesil200_ort": 57.81
+    },
+    {
+      "seed": 2322120094,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Gumuspala",
+        "Universite_Mah",
+        "Tahtakale",
+        "Yesilkent",
+        "MKP",
+        "Cihangir",
+        "Ambarli",
+        "Avcilar_Sahil",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 39,
+      "nesil1_en_iyi": 49.75,
+      "nesil1_ort": 62.44,
+      "nesil200_ort": 59.64
+    },
+    {
+      "seed": 2322120095,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Gumuspala",
+        "Avcilar_Sahil",
+        "Ambarli",
+        "Cihangir",
+        "MKP",
+        "Yesilkent",
+        "Tahtakale",
+        "Universite_Mah",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 31,
+      "nesil1_en_iyi": 45.38,
+      "nesil1_ort": 61.09,
+      "nesil200_ort": 58.24
+    },
+    {
+      "seed": 2322120096,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Gumuspala",
+        "Universite_Mah",
+        "Tahtakale",
+        "Yesilkent",
+        "MKP",
+        "Cihangir",
+        "Ambarli",
+        "Avcilar_Sahil",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 58,
+      "nesil1_en_iyi": 49.76,
+      "nesil1_ort": 62.73,
+      "nesil200_ort": 59.16
+    },
+    {
+      "seed": 2322120097,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Universite_Mah",
+        "Tahtakale",
+        "Yesilkent",
+        "MKP",
+        "Cihangir",
+        "Ambarli",
+        "Avcilar_Sahil",
+        "Gumuspala",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 47,
+      "nesil1_en_iyi": 48.28,
+      "nesil1_ort": 62.68,
+      "nesil200_ort": 57.35
+    },
+    {
+      "seed": 2322120098,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Gumuspala",
+        "Avcilar_Sahil",
+        "Ambarli",
+        "Cihangir",
+        "MKP",
+        "Yesilkent",
+        "Tahtakale",
+        "Universite_Mah",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 37,
+      "nesil1_en_iyi": 53.51,
+      "nesil1_ort": 65.29,
+      "nesil200_ort": 57.34
+    },
+    {
+      "seed": 2322120099,
+      "en_iyi_uzunluk": 42.47,
+      "en_iyi_tur": [
+        "Avcilar_Merkez",
+        "Gumuspala",
+        "Universite_Mah",
+        "Tahtakale",
+        "Yesilkent",
+        "MKP",
+        "Cihangir",
+        "Ambarli",
+        "Avcilar_Sahil",
+        "Avcilar_Merkez"
+      ],
+      "ilk_optimum_nesil": 21,
+      "nesil1_en_iyi": 51.44,
+      "nesil1_ort": 63.47,
+      "nesil200_ort": 58.72
+    }
+  ],
+  "mesafe_matrisi_36": {
+    "Avcilar_Merkez|Ambarli": 1.77,
+    "Avcilar_Merkez|Avcilar_Sahil": 2.05,
+    "Avcilar_Merkez|Gumuspala": 2.83,
+    "Avcilar_Merkez|Cihangir": 3.65,
+    "Avcilar_Merkez|Universite_Mah": 2.39,
+    "Avcilar_Merkez|MKP": 4.16,
+    "Avcilar_Merkez|Yesilkent": 8.32,
+    "Avcilar_Merkez|Tahtakale": 14.03,
+    "Ambarli|Avcilar_Sahil": 1.31,
+    "Ambarli|Gumuspala": 4.46,
+    "Ambarli|Cihangir": 1.88,
+    "Ambarli|Universite_Mah": 4.16,
+    "Ambarli|MKP": 5.5,
+    "Ambarli|Yesilkent": 9.66,
+    "Ambarli|Tahtakale": 15.37,
+    "Avcilar_Sahil|Gumuspala": 3.15,
+    "Avcilar_Sahil|Cihangir": 3.19,
+    "Avcilar_Sahil|Universite_Mah": 4.44,
+    "Avcilar_Sahil|MKP": 6.21,
+    "Avcilar_Sahil|Yesilkent": 10.37,
+    "Avcilar_Sahil|Tahtakale": 16.08,
+    "Gumuspala|Cihangir": 6.34,
+    "Gumuspala|Universite_Mah": 3.49,
+    "Gumuspala|MKP": 6.99,
+    "Gumuspala|Yesilkent": 10.77,
+    "Gumuspala|Tahtakale": 16.03,
+    "Cihangir|Universite_Mah": 6.04,
+    "Cihangir|MKP": 3.62,
+    "Cihangir|Yesilkent": 7.78,
+    "Cihangir|Tahtakale": 13.49,
+    "Universite_Mah|MKP": 5.69,
+    "Universite_Mah|Yesilkent": 7.28,
+    "Universite_Mah|Tahtakale": 12.54,
+    "MKP|Yesilkent": 4.16,
+    "MKP|Tahtakale": 9.87,
+    "Yesilkent|Tahtakale": 10.59
+  }
+}
